@@ -1,4 +1,4 @@
-<img width="2370" height="3377" alt="deepseek_mermaid_20260613_0af7a2" src="https://github.com/user-attachments/assets/08c49a77-c056-4d53-9167-8ff0f97ef76c" /># EpFlow Platform
+EpFlow Platform
 
 **EpFlow** 是一个面向专业开发者的 **AI 增强型低代码平台**，深度融合了领域驱动设计（DDD）、可视化流程编排、多智能体协作（Agent）以及**代码自动生成**技术。它能够将您设计的业务流程图，直接编译成高性能、可独立部署的 Java 微服务应用。
 
